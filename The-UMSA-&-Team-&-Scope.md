@@ -1,5 +1,8 @@
 # UNIVERSITY MANAGEMENT SYSTEM APPLICATION (UMSA)
 ***
+
+![](https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/blogs/2147489778/images/Y3RFbrVrTvG0GlYFjcXP_40._shutterstock_497978929.jpg)
+
 ## About UMSA
 > The "University Syllabus Management System (USMS)" is a dedicated standalone desktop application meticulously crafted to cater to the needs of course coordinators in university settings. This application is designed to operate offline, providing a comprehensive solution to enhance academic planning and communication efficiency by simplifying the creation, editing, administration, and distribution of syllabuses. The application is designed for the usage of Windows desktops. The application language will be in English and Turkish. This document is written assuming that Java programming language, JSON File Handling, and JavaFX will be used for the implementation.
 
