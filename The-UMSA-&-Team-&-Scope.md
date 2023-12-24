@@ -1,7 +1,7 @@
-**UNIVERSITY MANAGEMENT SYSTEM APPLICATION (UMSA)**
+# UNIVERSITY MANAGEMENT SYSTEM APPLICATION (UMSA)
 ***
 ## About UMSA
-The "University Syllabus Management System (USMS)" is a dedicated standalone desktop application meticulously crafted to cater to the needs of course coordinators in university settings. This application is designed to operate offline, providing a comprehensive solution to enhance academic planning and communication efficiency by simplifying the creation, editing, administration, and distribution of syllabuses. The application is designed for the usage of Windows desktops. The application language will be in English and Turkish. This document is written assuming that Java programming language, JSON File Handling, and JavaFX will be used for the implementation.
+> The "University Syllabus Management System (USMS)" is a dedicated standalone desktop application meticulously crafted to cater to the needs of course coordinators in university settings. This application is designed to operate offline, providing a comprehensive solution to enhance academic planning and communication efficiency by simplifying the creation, editing, administration, and distribution of syllabuses. The application is designed for the usage of Windows desktops. The application language will be in English and Turkish. This document is written assuming that Java programming language, JSON File Handling, and JavaFX will be used for the implementation.
 
 
 
@@ -19,9 +19,11 @@ The "University Syllabus Management System (USMS)" is a dedicated standalone des
 
 
 ## Scope of the UMSA
-The UMSA aims to streamline the creation and modification of syllabus, enabling users to store both current and previous syllabus versions. Its primary goal is to enhance user productivity by offering tools to simplify the syllabus renewal and publishing process, automating tasks that would otherwise be performed manually. The user can easily review previous versions and track changes while adding or editing syllabus.
+> The UMSA aims to streamline the creation and modification of syllabus, enabling users to store both current and previous syllabus versions. Its primary goal is to enhance user productivity by offering tools to simplify the syllabus renewal and publishing process, automating tasks that would otherwise be performed manually. The user can easily review previous versions and track changes while adding or editing syllabus.
 
-In essence, this system allows users to manage a set of syllabus versions and establish relationships between them. It provides the ability to produce a version for public updates on the University's website.
+> In essence, this system allows users to manage a set of syllabus versions and establish relationships between them. It provides the ability to produce a version for public updates on the University's website.
+
+
 
 
 
