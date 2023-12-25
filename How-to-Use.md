@@ -13,7 +13,7 @@
 
 > Within the 'Old Versions,' you can view the courses registered in the program. When you first open the screen, you will encounter a blank page. To view the entered records, simply click once on the button labeled 'Lecture'. Subsequently, you will be presented with all the courses recorded up to that point.To specifically search for a particular course, you need to use the 'Look For' button. After selecting the desired course from the 'Lecture' section, simply press the 'Look For' button. If you wish to make a comparison between two courses, you need to click on the desired courses and then click 'Select Course.' After that, you can view the selected courses next to the 'Compare' button. After completing your selections, you can transition to the 'Compare' page by clicking the 'Compare' button. Also in that page, the user can use the "delete" feature with select the course which he/she want to select and then press the "delete" button only. 
 
-| General Tab                       | Lecture                       | Lecture View                        | 
+| General Tab                       | Lecture                       | File View                        | 
 | ----------------------------- | ----------------------------- | ----------------------------- | 
 | ![ovv1](https://github.com/hilldandi/SE302_Sec2_Team6_SyllabusProject/assets/105327029/6b39ffc5-58aa-4601-b05f-eec4935b4067)     | ![ovv2](https://github.com/hilldandi/SE302_Sec2_Team6_SyllabusProject/assets/105327029/b6b6dbb3-27e7-434b-b345-9c71d8e8eb8a)      | ![ovv3](https://github.com/hilldandi/SE302_Sec2_Team6_SyllabusProject/assets/105327029/36aa33c1-c828-45be-a3d4-21bdc2be9fec)     | 
 
