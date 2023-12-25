@@ -19,18 +19,26 @@
 
 ***
 
-
-| Look For Lecture                       | Course Selecting                      |   
-| ----------------------------- | ----------------------------- |
-![ovv4](https://github.com/hilldandi/SE302_Sec2_Team6_SyllabusProject/assets/105327029/066f1103-e0c0-4725-88fd-878ee94d24f7)     | ![ovv5](https://github.com/hilldandi/SE302_Sec2_Team6_SyllabusProject/assets/105327029/03593a7b-cdb0-4d65-a815-2a9f6977e4dd)  
-
+| Look For Lecture                       | Course Selecting                      | Delete                        | 
+| ----------------------------- | ----------------------------- | ----------------------------- | 
+![ovv4](https://github.com/hilldandi/SE302_Sec2_Team6_SyllabusProject/assets/105327029/066f1103-e0c0-4725-88fd-878ee94d24f7)     | ![ovv5](https://github.com/hilldandi/SE302_Sec2_Team6_SyllabusProject/assets/105327029/03593a7b-cdb0-4d65-a815-2a9f6977e4dd)  |![denemedf](https://github.com/hilldandi/SE302_Sec2_Team6_SyllabusProject/assets/124376347/c2da3fd8-a584-468b-8c85-0396eb8e2f93) |
 
 
 
 
 
+   
 
-> To use the search feature, simply type the course you want to search for in the white box located in the top right corner of the same screen. Afterward, clicking the 'Search' button will sufficent.Similarly, using the 'Open' and 'Delete' buttons (Bottom Right Corner), you can either delete the selected course or open it to view.In this part of the program, after selecting the courses via "Select Course" (Figure 10) as explained above, you can view the changes made in each tab by pressing the "Compare" button. In the opening tab user could see the compared features of two version.
+   
+
+
+
+
+
+
+
+
+> To use the search feature, simply type the course you want to search for in the white box located in the top right corner of the same screen. Afterward, clicking the 'Search' button will sufficent.Similarly, using the 'Open' and 'Delete' buttons (Bottom Right Corner), you can either delete the selected course or open it to view.In this part of the program, after selecting the courses via "Select Course" (Figure 10) as explained above, you can view the changes made in each tab by pressing the "Compare" button. In the opening tab user could see the compared features of two version. In the "Compared Version" window, only second file's changed features will shown. For instance if the user change the Lab Hours 3 to 2  ,then in the window seen like "LabHrs 2" in the related tab.
 
 | Search                       | Compare                       | 
 | ----------------------------- | ----------------------------- |
